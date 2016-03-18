@@ -19,7 +19,17 @@ Maximum price > current price in at least one availability zone
 Persistent request if want more than one launch if terminated
 Subnet no preference to get lowest cost
 IAM role s3-admin-access
-Advanced Details: Add bootstrap file from local machine 
+
+Advanced Details: 
+
+Get bootstrap file from s3 
+
+#!/bin/bash
+sudo apt-get install awscli -y
+
+*** this next line works at the command line but not in a boot file. Why? 
+
+aws s3 sync --region us-east-1 s3://theanoboot .
 
 Step 4: Add Storage
 
