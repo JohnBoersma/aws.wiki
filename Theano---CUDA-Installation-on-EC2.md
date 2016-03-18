@@ -27,5 +27,39 @@ Step 4: Add Storage
 
 Step 5: Tag Spot Request
 
+Name TheanoEC2
 
+Step 6: Configure Security Group
 
+Create or choose SSHAccess
+
+SSH TCP 22 Anywhere (0.0.00/0)
+
+Step 7: Review Spot Instance Request
+
+Launch
+Select an existing key pair or create a new key pair
+Create or choose GPUKey
+Request Spot Instance
+
+Once instance is running, go to terminal:
+
+[only first time using a new .pem file]
+chmod 400 GPUKey.pem
+
+ssh ubuntu@<publicIP> -i GPUKey.pem
+
+[only first time logging into a new server]
+choose 'yes'
+
+Now in EC2 instance: 
+
+Get aws command line tools: 
+
+sudo apt-get install awscli
+Y
+aws s3 ls
+
+Terminate session: 
+
+exit
