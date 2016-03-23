@@ -4,3 +4,6 @@ ssh ec2-user@[ip address] -i [keyname].pem
 
 chmod 600 [keyname].pem
 
+For root access: 
+
+sudo su
