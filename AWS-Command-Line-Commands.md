@@ -7,3 +7,5 @@ chmod 600 [keyname].pem
 Elevate privileges to root:
 
 sudo su
+
+yum update -y
