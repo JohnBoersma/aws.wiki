@@ -9,3 +9,57 @@ Elevate privileges to root:
 sudo su
 
 yum update -y
+
+Install Apache: 
+
+yum install httpd -y
+
+Check it: 
+
+service httpd status
+
+Turn it on: 
+
+service httpd start
+
+Restart Apache on reboot: 
+
+chkconfig httpd on
+
+Create initial page: 
+
+cd /var/www/http
+nano index.html
+
+Note: for this to work, http access must be allowed in security group.
+
+Show available volumes and mountpoints: 
+
+lsblk
+
+Check volume for data: 
+
+file -s /dev/[volume name]
+
+response "data" means there is no file system, just raw block storage
+
+Format volume into file system: 
+
+mkfs -t ext4 /dev/[volume name]
+mkdir /fileserver
+mount /dev/[volume name] /fileserver
+
+Get rid of default lost+found directory: 
+
+cd /fileserver
+rm -rf lost+found/
+
+Unmount a volume: 
+
+umount /dev/[volume name]
+
+Delete Bash History: 
+
+history -c
+
+
