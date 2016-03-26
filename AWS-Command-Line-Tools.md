@@ -14,3 +14,8 @@ ls
 
 So the credentials are right there!  Not safe. That's why roles are good. 
 
+To get instance metadata: 
+
+curl http://<public IP>/latest/meta-data/
+
+will show available options. Type again followed by desired option to get values.
