@@ -19,3 +19,7 @@ To get instance metadata:
 curl http://<public IP>/latest/meta-data/
 
 will show available options. Type again followed by desired option to get values.
+
+Incomplete: 
+
+ec2-create-snapshot
