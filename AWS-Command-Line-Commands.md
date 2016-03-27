@@ -62,4 +62,10 @@ Delete Bash History:
 
 history -c
 
+Mount EFS volume: 
+
+sudo mount -t nfs4 $(curl -s http:/169.254.169.254/latest/meta-data/placement/availability-zone).[dns of availability zone of efs]:/ [directory location to mount]
+
+[for web applications, could be /var/www/html]
+
 
