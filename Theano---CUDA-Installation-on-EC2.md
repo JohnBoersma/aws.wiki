@@ -28,9 +28,9 @@ Get bootstrap file from s3
 
 sudo apt-get install awscli -y
 
-*** this next line works at the command line but not in a boot file. Why? 
+*** trying this: 
 
-aws s3 sync --region us-east-1 s3://theanoboot .
+aws s3 cp s3://theanoboot/testfile.txt .
 
 Step 4: Add Storage
 
