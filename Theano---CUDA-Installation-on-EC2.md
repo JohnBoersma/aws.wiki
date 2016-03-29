@@ -32,8 +32,7 @@ sudo apt-get install awscli -y
 
 *** Trying from here:
 
-aws s3 cp s3://theanoboot/testfile.txt .
-
+aws s3 cp s3://theanoboot/testfile.txt . --region us-east-1
 Step 4: Add Storage
 
 8 GIB SSD
