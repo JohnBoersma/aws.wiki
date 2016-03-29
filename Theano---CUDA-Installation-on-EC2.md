@@ -26,9 +26,11 @@ Get bootstrap file from s3
 
 '#!/bin/bash
 
+sudo apt-get update -y
+
 sudo apt-get install awscli -y
 
-*** trying this: 
+*** Trying from here:
 
 aws s3 cp s3://theanoboot/testfile.txt .
 
