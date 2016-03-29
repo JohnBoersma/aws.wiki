@@ -24,7 +24,8 @@ Advanced Details:
 
 Get bootstrap file from s3 
 
-#!/bin/bash
+'#!/bin/bash
+
 sudo apt-get install awscli -y
 
 *** this next line works at the command line but not in a boot file. Why? 
