@@ -28,5 +28,5 @@ Name tag made up of CIDR-AZ, like 10.0.1.0-us-east-1b
 
 Yes, Create
 
-
+Create more: 10.0.2.0 in 1c, etc.
 
