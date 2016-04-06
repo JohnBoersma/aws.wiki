@@ -68,4 +68,8 @@ sudo mount -t nfs4 $(curl -s http:/169.254.169.254/latest/meta-data/placement/av
 
 [for web applications, could be /var/www/html]
 
+To download file from internet: 
+
+wget http://...
+
 
