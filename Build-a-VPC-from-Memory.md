@@ -46,5 +46,113 @@ Yes, Attach
 
 Create Route Table to connect Internet Gateway to subnets 
 
+Name MyInternetRouteTable
+
+Choose new VPC
+
+Yes, Create
+
+Click on Routes
+
+Edit
+
+Add Another Route
+
+Select Target, pick the new Internet Gateway
+
+Destination 0.0.0.0/0
+
+Save
+
+Look at Subnet Associations
+
+Associate with Subnet to give that subnet internet accessibility
+
+Edit
+
+Check subnet desired to have internet access 
+
+Save
+
+Deploy an EC2 instance in the internet facing subnet, and a non-internet facing subnet
+
+Go to EC2
+
+Launch Instance
+
+Amazon AMI
+
+t2 micro
+
+Network: select VPC
+
+Select web-facing subnet
+
+Auto-assign public IP: Enable
+
+Tag MyWebServer1
+
+Create a new security group
+
+Allow SSH and HTTP access to everywhere
+
+Launch
+
+Create a new key pair
+
+Download
+
+Cut and paste key into clipboard
+
+launch instances
+
+View Instances
+
+Launch another one
+
+t2 micro
+
+Select network (VPC), subnet that is not internet enabled
+
+Tag MyDBServer
+
+Put in same security group as first subnet server
+
+Review and Launch
+
+Launch
+
+Use same key pair as other subnet / server
+
+Launch Instance
+
+nano MyNewKeyPair.pem paste in key pair
+
+Get public IP address for web-accessible subnet
+
+ssh ec2-user@<ip address> -i MyNewKeyPair.pem
+
+yes
+
+chmod 600 MyNewKeyPair.pem
+
+ssh
+
+sudo su
+
+yum update -y
+
+Get private IP address of DB server
+
+Create private key using nano, cut and paste
+
+chmod it
+
+ssh into private IP instance
+
+sudo su
+
+yum update -y fails
+
 
 
