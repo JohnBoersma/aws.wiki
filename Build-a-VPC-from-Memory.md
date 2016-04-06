@@ -154,5 +154,110 @@ sudo su
 
 yum update -y fails
 
+Security Groups
+
+Create Security Group
+
+Security Group Name, Description MyNATSG
+
+Assign to VPC
+
+Create
+
+Type HTTP, Source Custom IP of DB Subnet
+
+Same for HTTPS
+
+Save
+
+Same on Outbound
+
+Back to EC2
+
+Launch Instance
+
+Community AMIs
+
+search on nat
+
+Select amzn-ami-vpc-nat-hvm...gp2
+
+t2 micro
+
+next
+
+Network choose VPC
+
+Choose public subnet
+
+Disable auto-assign public IP
+
+Tag MyNATVM
+
+Review and Launch
+
+Put in MYNATSG security group
+
+Review and Launch
+
+Ignore port 22 warning
+
+Launch
+
+Use MyNewKeyPair.pem
+
+Launch Instance
+
+View Instances
+
+Elastic IPs
+
+Allocate New Address
+
+Yes, Allocate
+
+Close
+
+Associate Address
+
+Instance MyNATVM
+
+Associate
+
+EC2
+
+Select NAT
+
+Actions Networking Change Source / Dest. Check
+
+Yes, Disable
+
+VPC
+
+Route Tables
+
+Select Main (not public) Route Table
+
+Routes
+
+Edit
+
+Add Another Route
+
+Target MyNATVM
+
+Destination 0.0.0.0/0
+
+Save
+
+For DB Server
+
+yum update -y
+
+Now it works 
+
+yum install mysql -y
+
+
 
 
