@@ -23,3 +23,7 @@ will show available options. Type again followed by desired option to get values
 Incomplete: 
 
 ec2-create-snapshot
+
+To copy a bucket:
+
+aws s3 cp --recursive /var/www/htms s3://[bucketname]
