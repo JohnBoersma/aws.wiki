@@ -32,3 +32,9 @@ Get list of what's in a bucket:
 
 aws s3 ls [bucketname]
 
+Synchronize bucket to directory:
+
+aws s3 sync --recursive /var/www/html s3://[bucketname]//
+
+
+
