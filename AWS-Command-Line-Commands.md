@@ -72,4 +72,8 @@ To download file from internet:
 
 wget http://...
 
+Start Apache on reboot:
+
+chkconfig httpd on
+
 
