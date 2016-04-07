@@ -10,5 +10,9 @@ service crond status
 
 service crond stop
 
+To start cron on reboot: 
+
+chkconfig crond on
+
 
 
