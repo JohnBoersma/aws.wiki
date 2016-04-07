@@ -59,3 +59,10 @@ $selected = mysql_select_db($dbname,$dbhandle)
 echo "Connected to Database - $dbname";
 
 ?>
+
+Necessary /html permissions: 
+
+chown -R apache.apache html
+chmod -R 755 html
+
+
