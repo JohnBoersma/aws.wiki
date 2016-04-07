@@ -27,3 +27,8 @@ ec2-create-snapshot
 To copy a bucket:
 
 aws s3 cp --recursive /var/www/htms s3://[bucketname]
+
+Get list of what's in a bucket: 
+
+aws s3 ls [bucketname]
+
