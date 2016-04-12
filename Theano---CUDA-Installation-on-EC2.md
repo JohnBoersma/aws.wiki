@@ -60,7 +60,7 @@ Once instance is running, go to terminal:
 [only first time using a new .pem file]
 chmod 400 GPUKey.pem
 
-ssh ubuntu@<publicIP> -i GPUKey.pem
+ssh ubuntu@[publicIP] -i GPUKey.pem
 
 [only first time logging into a new server]
 choose 'yes'
