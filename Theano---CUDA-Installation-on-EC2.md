@@ -22,21 +22,7 @@ IAM role s3-admin-access
 
 Advanced Details: 
 
-Get bootstrap file from s3 
-
-'#!/bin/bash
-
-sudo apt-get update -y
-
-sudo apt-get install awscli -y
-
-*** Places in root directory and run:
-
-aws s3 cp s3://theanoboot/testbash.txt /home/ubuntu/ --region us-east-1
-
-chmod 755 testbash.txt
-
-./testbash.txt
+Upload bootstrap file theanoboot.txt
 
 Step 4: Add Storage
 
