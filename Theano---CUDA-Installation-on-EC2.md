@@ -32,7 +32,7 @@ sudo apt-get install awscli -y
 
 *** Places in root directory:
 
-aws s3 cp s3://theanoboot/testbash.txt . --region us-east-1
+aws s3 cp s3://theanoboot/testbash.txt /home/ubuntu/ --region us-east-1
 
 Step 4: Add Storage
 
@@ -67,11 +67,9 @@ choose 'yes'
 
 Now in EC2 instance: 
 
-Get aws command line tools: 
+Find uploaded file:
 
-sudo apt-get install awscli
-Y
-aws s3 ls
+ls
 
 Terminate session: 
 
