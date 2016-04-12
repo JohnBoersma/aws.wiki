@@ -30,9 +30,13 @@ sudo apt-get update -y
 
 sudo apt-get install awscli -y
 
-*** Places in root directory:
+*** Places in root directory and run:
 
 aws s3 cp s3://theanoboot/testbash.txt /home/ubuntu/ --region us-east-1
+
+chmod 755 testbash.txt
+
+./testbash.txt
 
 Step 4: Add Storage
 
