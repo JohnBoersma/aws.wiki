@@ -55,12 +55,11 @@ ssh ubuntu@[publicIP] -i GPUKey.pem
 [only first time logging into a new server]
 choose 'yes'
 
-Now in EC2 instance: 
+cuda-install-samples-7.5.sh ~/
 
-Find uploaded file:
+cd NVIDIA\_CUDA-7.5\_Samples/1\_Utilities/deviceQuery
 
-ls
+make
 
-Terminate session: 
+./deviceQuery
 
-exit
