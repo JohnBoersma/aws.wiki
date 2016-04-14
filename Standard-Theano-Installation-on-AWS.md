@@ -36,3 +36,16 @@ sudo apt-get install -y git
 
 sudo pip install Theano
 
+sudo apt-get install nvidia-current
+
+sudo apt-get install nvidia-cuda-toolkit
+
+sudo dpkg -i cuda-repo-ubuntu1404_7.5-18_amd64.deb
+
+sudo apt-get update
+
+sudo apt-get install -y cuda cuda-7-5 cuda-runtime-7-5 cuda-drivers nvidia-opencl-icd-352
+
+sudo reboot
+
+Fix here: https://devtalk.nvidia.com/default/topic/880246/cuda-7-5-unstable-on-ec2-/
